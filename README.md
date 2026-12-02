@@ -1,0 +1,58 @@
+# Advent of Code 2026
+
+Solutions in TypeScript.
+
+## Progress and timings
+
+Run a day with `npm run day -- <day>`. Timings measure each solution function once on your input; they are useful for comparison, not rigorous benchmarks. After AoC accepts an answer, record its star with `npm run star -- <day> <part>`.
+
+| Day | Stars | Part 1 | Part 2 | Total |
+| :---: | :---: | ---: | ---: | ---: |
+| [Day 1](https://adventofcode.com/2026/day/1) | ☆☆ | — | — | — | [solution](src/day01.ts) |
+| [Day 2](https://adventofcode.com/2026/day/2) | ☆☆ | — | — | — | [solution](src/day02.ts) |
+| [Day 3](https://adventofcode.com/2026/day/3) | ☆☆ | — | — | — | [solution](src/day03.ts) |
+| [Day 4](https://adventofcode.com/2026/day/4) | ☆☆ | — | — | — | [solution](src/day04.ts) |
+| [Day 5](https://adventofcode.com/2026/day/5) | ☆☆ | — | — | — | [solution](src/day05.ts) |
+| [Day 6](https://adventofcode.com/2026/day/6) | ☆☆ | — | — | — | [solution](src/day06.ts) |
+| [Day 7](https://adventofcode.com/2026/day/7) | ☆☆ | — | — | — | [solution](src/day07.ts) |
+| [Day 8](https://adventofcode.com/2026/day/8) | ☆☆ | — | — | — | [solution](src/day08.ts) |
+| [Day 9](https://adventofcode.com/2026/day/9) | ☆☆ | — | — | — | [solution](src/day09.ts) |
+| [Day 10](https://adventofcode.com/2026/day/10) | ☆☆ | — | — | — | [solution](src/day10.ts) |
+| [Day 11](https://adventofcode.com/2026/day/11) | ☆☆ | — | — | — | [solution](src/day11.ts) |
+| [Day 12](https://adventofcode.com/2026/day/12) | ☆☆ | — | — | — | [solution](src/day12.ts) |
+| [Day 13](https://adventofcode.com/2026/day/13) | ☆☆ | — | — | — | [solution](src/day13.ts) |
+| [Day 14](https://adventofcode.com/2026/day/14) | ☆☆ | — | — | — | [solution](src/day14.ts) |
+| [Day 15](https://adventofcode.com/2026/day/15) | ☆☆ | — | — | — | [solution](src/day15.ts) |
+| [Day 16](https://adventofcode.com/2026/day/16) | ☆☆ | — | — | — | [solution](src/day16.ts) |
+| [Day 17](https://adventofcode.com/2026/day/17) | ☆☆ | — | — | — | [solution](src/day17.ts) |
+| [Day 18](https://adventofcode.com/2026/day/18) | ☆☆ | — | — | — | [solution](src/day18.ts) |
+| [Day 19](https://adventofcode.com/2026/day/19) | ☆☆ | — | — | — | [solution](src/day19.ts) |
+| [Day 20](https://adventofcode.com/2026/day/20) | ☆☆ | — | — | — | [solution](src/day20.ts) |
+| [Day 21](https://adventofcode.com/2026/day/21) | ☆☆ | — | — | — | [solution](src/day21.ts) |
+| [Day 22](https://adventofcode.com/2026/day/22) | ☆☆ | — | — | — | [solution](src/day22.ts) |
+| [Day 23](https://adventofcode.com/2026/day/23) | ☆☆ | — | — | — | [solution](src/day23.ts) |
+| [Day 24](https://adventofcode.com/2026/day/24) | ☆☆ | — | — | — | [solution](src/day24.ts) |
+| [Day 25](https://adventofcode.com/2026/day/25) | ☆☆ | — | — | — | [solution](src/day25.ts) |
+
+## Setup
+
+Requires Node.js 22.9 or newer.
+
+```sh
+npm install
+cp .env.example .env
+```
+
+Set `AOC_SESSION` in `.env` to the `session` cookie value from your Advent of Code login. Keep `.env` private; it is ignored by Git. Run `npm run day -- 1` to download your private input and run Day 1. Downloaded inputs are also ignored by Git.
+
+Create `src/dayNN.ts` with two exports:
+
+```ts
+export function part1(input: string): string | number {
+  return 0;
+}
+
+export function part2(input: string): string | number {
+  return 0;
+}
+```
