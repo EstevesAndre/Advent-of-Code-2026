@@ -4,11 +4,11 @@ Solutions in TypeScript.
 
 ## Progress and timings
 
-Run a day with `npm run day -- <day>`. Timings measure each solution function once on your input; they are useful for comparison, not rigorous benchmarks. After AoC accepts an answer, record its star with `npm run star -- <day> <part>`.
+Run both parts with `npm run day -- <day>`, or one part with `npm run day -- <day> <part>`. Timings measure each solution function once on your input; they are useful for comparison, not rigorous benchmarks. After AoC accepts an answer, record its star with `npm run star -- <day> <part>`.
 
 | Day | Stars | Part 1 | Part 2 | Total |
 | :---: | :---: | ---: | ---: | ---: |
-| [Day 1](https://adventofcode.com/2026/day/1) | ☆☆ | — | — | — | [solution](src/day01.ts) |
+| [Day 1](https://adventofcode.com/2026/day/1) | ⭐⭐ | 0.385 ms | 0.344 ms | 0.729 ms | [solution](src/day01.ts) |
 | [Day 2](https://adventofcode.com/2026/day/2) | ☆☆ | — | — | — | [solution](src/day02.ts) |
 | [Day 3](https://adventofcode.com/2026/day/3) | ☆☆ | — | — | — | [solution](src/day03.ts) |
 | [Day 4](https://adventofcode.com/2026/day/4) | ☆☆ | — | — | — | [solution](src/day04.ts) |

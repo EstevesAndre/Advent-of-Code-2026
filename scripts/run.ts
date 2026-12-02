@@ -5,7 +5,10 @@ import { pathToFileURL } from "node:url";
 type DayProgress = { part1Star?: boolean; part2Star?: boolean; part1Ms?: number; part2Ms?: number };
 
 const day = Number(process.argv[2]);
-if (!Number.isInteger(day) || day < 1 || day > 25) throw new Error("Usage: npm run day -- <1-25>");
+const requestedPart = process.argv[3] === undefined ? undefined : Number(process.argv[3]);
+if (!Number.isInteger(day) || day < 1 || day > 25 || (requestedPart !== undefined && ![1, 2].includes(requestedPart))) {
+  throw new Error("Usage: npm run day -- <day 1-25> [part 1-2]");
+}
 
 const id = String(day).padStart(2, "0");
 const inputPath = `inputs/day${id}.txt`;
@@ -30,7 +33,8 @@ const solution = await import(pathToFileURL(`${process.cwd()}/src/day${id}.ts`).
 const progress = JSON.parse(await readFile("progress.json", "utf8")) as Record<string, DayProgress>;
 const entry = progress[id] ?? {};
 
-for (const part of [1, 2] as const) {
+const parts: (1 | 2)[] = requestedPart === undefined ? [1, 2] : [requestedPart as 1 | 2];
+for (const part of parts) {
   const start = performance.now();
   const answer = await solution[`part${part}`](input);
   const elapsed = performance.now() - start;
