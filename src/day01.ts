@@ -1,6 +1,8 @@
+import { numbers } from "./input.js";
+
 export function part1(input: string): string | number {
   const counts = new Map<number, number>();
-  for (const id of input.trim().split(/\s+/).map(Number)) {
+  for (const id of numbers(input)) {
     counts.set(id, (counts.get(id) ?? 0) + 1);
   }
 
@@ -10,9 +12,8 @@ export function part1(input: string): string | number {
 }
 
 export function part2(input: string): string | number {
-  void input;
   const counts = new Map<number, number>();
-  for (const id of input.trim().split(/\s+/).map(Number)) {
+  for (const id of numbers(input)) {
     counts.set(id, (counts.get(id) ?? 0) + 1);
   }
 

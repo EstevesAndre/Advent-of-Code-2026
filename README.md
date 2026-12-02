@@ -8,8 +8,8 @@ Run both parts with `npm run day -- <day>`, or one part with `npm run day -- <da
 
 | Day | Stars | Part 1 | Part 2 | Total |
 | :---: | :---: | ---: | ---: | ---: |
-| [Day 1](https://adventofcode.com/2026/day/1) | ⭐⭐ | 0.385 ms | 0.344 ms | 0.729 ms | [solution](src/day01.ts) |
-| [Day 2](https://adventofcode.com/2026/day/2) | ☆☆ | — | — | — | [solution](src/day02.ts) |
+| [Day 1](https://adventofcode.com/2026/day/1) | ⭐⭐ | 0.379 ms | 0.316 ms | 0.695 ms | [solution](src/day01.ts) |
+| [Day 2](https://adventofcode.com/2026/day/2) | ⭐⭐ | 0.070 ms | 0.136 ms | 0.206 ms | [solution](src/day02.ts) |
 | [Day 3](https://adventofcode.com/2026/day/3) | ☆☆ | — | — | — | [solution](src/day03.ts) |
 | [Day 4](https://adventofcode.com/2026/day/4) | ☆☆ | — | — | — | [solution](src/day04.ts) |
 | [Day 5](https://adventofcode.com/2026/day/5) | ☆☆ | — | — | — | [solution](src/day05.ts) |
