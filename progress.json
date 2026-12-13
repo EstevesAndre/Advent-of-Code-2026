@@ -2,7 +2,8 @@
   "10": {
     "part1Ms": 3.295,
     "part2Ms": 233.793,
-    "part1Star": true
+    "part1Star": true,
+    "part2Star": true
   },
   "11": {
     "part1Ms": 0.25,
@@ -61,6 +62,7 @@
   "09": {
     "part1Ms": 55.984,
     "part1Star": true,
-    "part2Ms": 22.955
+    "part2Ms": 22.955,
+    "part2Star": true
   }
 }
