@@ -1,4 +1,10 @@
 {
+  "11": {
+    "part1Ms": 0.25,
+    "part1Star": true,
+    "part2Ms": 104.743,
+    "part2Star": true
+  },
   "01": {
     "part1Ms": 0.379,
     "part2Ms": 0.316,
