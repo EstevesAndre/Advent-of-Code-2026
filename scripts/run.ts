@@ -35,8 +35,13 @@ const entry = progress[id] ?? {};
 
 const parts: (1 | 2)[] = requestedPart === undefined ? [1, 2] : [requestedPart as 1 | 2];
 for (const part of parts) {
+  const solve = solution[`part${part}`];
+  if (typeof solve !== "function") {
+    console.log(`Part ${part}: no local solution to run`);
+    continue;
+  }
   const start = performance.now();
-  const answer = await solution[`part${part}`](input);
+  const answer = await solve(input);
   const elapsed = performance.now() - start;
   entry[`part${part}Ms`] = Number(elapsed.toFixed(3));
   console.log(`Part ${part}: ${answer} (${elapsed.toFixed(3)} ms)`);
