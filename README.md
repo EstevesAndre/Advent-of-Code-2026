@@ -14,7 +14,7 @@ Run both parts with `npm run day -- <day>`, or one part with `npm run day -- <da
 | [Day 4](https://adventofcode.com/2026/day/4) | ⭐⭐ | 1.126 ms | 4.769 ms | 5.895 ms | [solution](src/day04.ts) |
 | [Day 5](https://adventofcode.com/2026/day/5) | ⭐⭐ | 0.165 ms | 8.350 ms | 8.515 ms | [solution](src/day05.ts) |
 | [Day 6](https://adventofcode.com/2026/day/6) | ⭐⭐ | 3.587 ms | 2.139 ms | 5.726 ms | [solution](src/day06.ts) |
-| [Day 7](https://adventofcode.com/2026/day/7) | ☆☆ | — | — | — | [solution](src/day07.ts) |
+| [Day 7](https://adventofcode.com/2026/day/7) | ⭐⭐ | 0.582 ms | 7.643 ms | 8.225 ms | [solution](src/day07.ts) |
 | [Day 8](https://adventofcode.com/2026/day/8) | ⭐⭐ | 0.096 ms | 0.110 ms | 0.206 ms | [solution](src/day08.ts) |
 | [Day 9](https://adventofcode.com/2026/day/9) | ☆☆ | — | — | — | [solution](src/day09.ts) |
 | [Day 10](https://adventofcode.com/2026/day/10) | ☆☆ | — | — | — | [solution](src/day10.ts) |

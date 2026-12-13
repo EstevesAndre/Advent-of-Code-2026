@@ -46,5 +46,11 @@
     "part2Ms": 0.11,
     "part1Star": true,
     "part2Star": true
+  },
+  "07": {
+    "part1Ms": 0.582,
+    "part2Ms": 7.643,
+    "part1Star": true,
+    "part2Star": true
   }
 }
